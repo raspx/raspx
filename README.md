@@ -1,2 +1,2 @@
 <p align="center">
-<img src="https://github.com/raspx/raspx/blob/ce5f772a975dc811ae95ae24aed637a388e6ca79/image(1).png" />
+<img src="https://github.com/raspx/raspx/blob/26b102a5a47a8f8c3542113e75927bce78a74887/2026_12_26_11w_Kleki.png" />
